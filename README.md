@@ -1,43 +1,87 @@
+<!--
+Manual step: copy this README.md to the root of Muhammadumer2003/Muhammadumer2003, and put profile-3d.yml in .github/workflows/. The isometric calendars can be added after the workflow has pushed profile-3d-contrib/.
+-->
 
-<!-- 
+<div align="center">
 
-[![An image of @Muhammadumer2003's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/Muhammadumer2003)](https://holopin.io/@Muhammadumer2003) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,55:24283b,100:7aa2f7&height=240&section=header&text=Umer&fontSize=78&fontColor=c0caf5&animation=twinkling&fontAlignY=34&desc=AI%20and%20LLM%20automation%20-%20system%20design%20-%20fullstack&descAlignY=58&descAlign=50&descSize=18" width="100%" alt="Header scene: Umer, AI and LLM automation, system design, fullstack" />
 
-<!-- <img align="right" alt="GIF" height="160px" src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" /> -->
-<img align="right" alt="GIF" height="220px" src="https://user-images.githubusercontent.com/104893311/219148682-fd27b1a7-85a4-4ac7-8a49-6025a58fb62c.gif" />
+# Umer
 
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=Muhammadumer2003&label=Profile%20views&color=0e75b6&style=flat" alt="Muhammadumer2003" /> 
-  <img alt="GitHub User's stars" src="https://img.shields.io/github/stars/Muhammadumer2003?label=Stars">
-</p>
+[Muhammadumer2003](https://github.com/Muhammadumer2003)
 
-- 👨‍💻 I’m currently working on **Automations using AI and LLMs**. 🐦🔧
-- 🚀 Additionally, I'm immersing myself in the art of **System Design**. ⚙️
-- 📚 I’m more interested in **FullStack** technologies. 📤
-- 💪🏼 Future Goals:
-    - Dedicate more time to contributing to **Open-Source** technologies. 🌌
-    - Develop Generative AI-based efficient services. 🤖
-    - Learn **PHP** as a low-latency language. ⏱️
-- ⚡ Fun fact: I love to use **HashMap** and **HashSet**. #️⃣
+AI and LLM automation · system design · fullstack
 
-<p>
-</p>
+<a href="https://github.com/Muhammadumer2003"><img src="https://komarev.com/ghpvc/?username=Muhammadumer2003&label=PROFILE%20VIEWS&color=7aa2f7&style=flat-square" alt="Profile views" /></a>
+&nbsp;
+<img src="https://img.shields.io/github/stars/Muhammadumer2003?label=Stars&style=flat-square&color=7aa2f7&labelColor=24283b" alt="GitHub stars" />
 
-# 💻Tech Stack <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> 
+</div>
 
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,java,js,ts,go,py,html,babel,bootstrap,css,pug,react,redux,sass,tailwind,materialui,nextjs,angular,vite,nodejs,express,graphql,nestjs,flask,fastapi,spring,elasticsearch,mongodb,mysql,postgres,redis,sqlite,firebase,jest,selenium,docker,kubernetes,githubactions,aws,azure,vercel,bash,discord,eclipse,git,github,heroku,linux,postman,stackoverflow,vscode,webstorm,notion,idea&theme=dark)](https://skillicons.dev)
+## Work
 
-## ⚙️GitHub Analytics
+**AI and LLM automation.** Automations that use AI and LLMs as a step: input, call, result.
 
-<p align="center">  
-<a href="https://github.com/Muhammadumer2003">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Muhammadumer2003&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Muhammadumer2003&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
+**System design.** Boundaries, data ownership, and what a slow dependency does to the caller.
 
-## ⚡Recent GitHub Activity
- 
-  [![UMER's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Muhammadumer2003&bg_color=18122B&color=6096B4&line=3A98B9&point=FCFFE7&area=true&hide_border=false)](https://github.com/ashutosh00710/github-readme-activity-graph)
-  
- <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+**Fullstack.** Interface, API, and data store.
+
+## Direction
+
+- More open-source contributions.
+- Generative-AI services.
+- Learn PHP as a low-latency language.
+
+HashMap and HashSet.
+
+## Stack
+
+<table>
+<tr>
+<td width="108" valign="middle"><strong>Languages</strong></td>
+<td><img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,go,py,html&theme=dark&perline=8" alt="Languages: C, C++, Java, JavaScript, TypeScript, Go, Python, HTML" /></td>
+</tr>
+<tr>
+<td valign="middle"><strong>Frontend</strong></td>
+<td><img src="https://skillicons.dev/icons?i=babel,bootstrap,css,pug,react,redux,sass,tailwind,materialui,nextjs,angular,vite&theme=dark&perline=6" alt="Frontend: Babel, Bootstrap, CSS, Pug, React, Redux, Sass, Tailwind, Material UI, Next.js, Angular, Vite" /></td>
+</tr>
+<tr>
+<td valign="middle"><strong>Backend</strong></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,graphql,nestjs,flask,fastapi,spring&theme=dark&perline=7" alt="Backend: Node.js, Express, GraphQL, NestJS, Flask, FastAPI, Spring" /></td>
+</tr>
+<tr>
+<td valign="middle"><strong>Data</strong></td>
+<td><img src="https://skillicons.dev/icons?i=elasticsearch,mongodb,mysql,postgres,redis,sqlite,firebase&theme=dark&perline=7" alt="Data: Elasticsearch, MongoDB, MySQL, Postgres, Redis, SQLite, Firebase" /></td>
+</tr>
+<tr>
+<td valign="middle"><strong>Platform</strong></td>
+<td><img src="https://skillicons.dev/icons?i=jest,selenium,docker,kubernetes,githubactions,aws,azure,vercel,bash,discord,eclipse,git,github,heroku,linux,postman,stackoverflow,vscode,webstorm,notion,idea&theme=dark&perline=11" alt="Platform: Jest, Selenium, Docker, Kubernetes, GitHub Actions, AWS, Azure, Vercel, Bash, Discord, Eclipse, Git, GitHub, Heroku, Linux, Postman, Stack Overflow, VS Code, WebStorm, Notion, IntelliJ IDEA" /></td>
+</tr>
+</table>
+
+## Contributions
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:1a1b26,40:24283b,100:7aa2f7&height=88&section=header" width="100%" alt="Cylinder depth bar" />
+
+<br />
+
+<img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Muhammadumer2003&theme=tokyonight&stats=true&format=png" width="100%" alt="Isometric contribution graph for Muhammadumer2003" />
+
+</div>
+
+
+## Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Muhammadumer2003&theme=tokyo-night&bg_color=1a1b26&hide_border=true&radius=8&height=280" width="100%" alt="GitHub activity graph, Tokyo Night" />
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,45:24283b,100:1a1b26&height=140&section=footer&text=Muhammadumer2003&fontSize=22&fontColor=565f89&fontAlignY=68&animation=twinkling" width="100%" alt="Footer scene" />
+
+</div>
